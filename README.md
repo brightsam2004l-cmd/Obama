@@ -1,0 +1,2 @@
+# Obama
+Learning c programming 
